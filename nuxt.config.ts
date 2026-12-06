@@ -96,7 +96,7 @@ export default defineNuxtConfig({
     inlineRouteRules: true,
   },
   umami: {
-    id: "",
-    host: "",
+    id: "5fb6393a-3ca2-4c4c-9ce3-532a60542348",
+    host: "https://stats.alrico.es",
   },
 });
