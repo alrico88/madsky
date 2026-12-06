@@ -14,7 +14,21 @@ export default defineNuxtConfig({
 
   css: ["@/assets/main.css", "@/assets/main.scss"],
 
-  modules: ["@vueuse/nuxt", "@vite-pwa/nuxt", "@nuxt/ui", "nuxt-umami"],
+  modules: [
+    "@vueuse/nuxt",
+    "@vite-pwa/nuxt",
+    "@nuxt/ui",
+    "nuxt-umami",
+    "@nuxtjs/sitemap",
+  ],
+
+  site: { url: "https://madsky.alrico.es" },
+
+  sitemap: {
+    sources: ["/api/__sitemap__/urls"],
+    exclude: ["/record/**"],
+    cacheMaxAgeSeconds: 3600,
+  },
 
   ui: { colorMode: false },
 
